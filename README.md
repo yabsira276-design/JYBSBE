@@ -1,2 +1,2 @@
 # JYBSBE
-It is ecomates like Amazon AliExpress etc
+jysbe e-commerce buy and sell
